@@ -2,7 +2,7 @@
 
 This program trains an AI agent to play Flappy Bird using the PLE (Pygame Learning Environment) library.
 
-<img src="../include/images/flappybird.webp" alt="Flappy Bird Image" width="400">
+<img src="../include/images/flappybird.webp" alt="Flappy Bird Video" width="300">
 
 <b>Required dependencies:</b> numpy, csv, ple
 
