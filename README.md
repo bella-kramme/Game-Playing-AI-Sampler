@@ -4,6 +4,7 @@ Collection of AI agents trained to play various games from PLE (Pygame Learning 
 
 <p>
   <img src="include/images/frozenlake.jpg" alt="FrozenLake Image" width="300">
+  <img src="include/images/flappybird_img.png" alt="Flappy Bird Image" width="300">
 </p>
 
 See README in any of the game repos (FrozenLake, Flappy Bird, Taxi) for more information on the specific games. Environment setup may be required.
