@@ -2,7 +2,7 @@
 
 Collection of AI agents trained to play various games from PLE (Pygame Learning Environment) library, including Flappy Bird, FrozenLake, and Taxi.
 
-<p>
+<p align="center">
   <img src="include/images/frozenlake.jpg" alt="FrozenLake Image" width="300">
   <img src="include/images/flappybird_img.png" alt="Flappy Bird Image" width="300">
 </p>
