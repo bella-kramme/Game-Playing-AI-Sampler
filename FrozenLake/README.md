@@ -8,4 +8,4 @@ This agent is trained using Q-learning to play the simple FrozenLake game from t
 
 ### Run instructions:
 Download `frozenlake.py` from this repository. Install all dependencies as listed above. In local terminal, run `python3 frozenlake.py`. 
-After the agent trains (may take several seconds), a graph will appear displaying a running average of average reward per episode. Close the graph, and the agent will play FrozenLake in a new tab.
+After the agent trains (may take several seconds), a graph will appear displaying a running average of average reward per episode. Close the graph, and the agent will play the FrozenLake game in a new tab.
