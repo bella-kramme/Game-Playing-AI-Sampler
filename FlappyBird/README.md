@@ -1,6 +1,6 @@
 ## Flappy Bird AI Training & Player
 
-This program trains an AI agent to play Flappy Bird using the PLE (Pygame Learning Environment) library.
+This agent is trained using Q-learning with epsilon greedy policy to play Flappy Bird using the PLE (Pygame Learning Environment) library.
 
 <img src="../include/images/flappybird.webp" alt="Flappy Bird Video" width="300">
 
