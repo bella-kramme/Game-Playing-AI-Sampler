@@ -4,6 +4,9 @@ This agent is trained using Q-learning with epsilon greedy policy to play Flappy
 
 <img src="../include/images/flappybird.webp" alt="Flappy Bird Video" width="300">
 
-<b>Required dependencies:</b> numpy, csv, ple
+<b>Required dependencies:</b> numpy, csv, ple*
 
-<b>Note:</b> ple dependency satisfied by game environment setup as described below.
+<b>*Note:</b> ple dependency satisfied by game environment setup as described below.
+
+### Run instructions:
+This game will require local environment setup. Clone this repository to your local machine and install all dependencies as listed above. Open a terminal in your cloned directory and run `python3 flappybird_training.py`. This program will train the Flappy Bird agent and save training data in a .csv file as `q_table_flappybird.csv`. This will likely take several minutes. Then, run `python3 run_flappybird.py` to watch the AI agent play the game using training data.
